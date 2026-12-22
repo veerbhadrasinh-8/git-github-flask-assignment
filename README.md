@@ -20,15 +20,11 @@ The recommit therefore includes all three fields. Original sequential commits re
 on backup_before_reset. Rebase skips equivalent patches already in main; it does
 not squash them. See the documentation for exact commands and evidence.
 
-## Pending manual requirement
-SSH key registration and SSH clone require account authorization (admin:public_key
-scope unavailable). Initial clone used HTTPS. Do not claim SSH setup completed.
-Use GitHub Settings > SSH and GPG keys to add your public key, then:
-```sh
-ssh-keygen -t ed25519 -C "YOUR_EMAIL"
-# Add only ~/.ssh/id_ed25519.pub to GitHub; never share the private key.
-ssh -T git@github.com
-git clone git@github.com:veerbhadrasinh-8/git-github-flask-assignment.git
-```
-Capture real SSH setup/clone screenshots and add them to the report before submission.
-Upload only the final ZIP to your submission portal.
+## SSH verification completed
+The user registered an SSH key and completed authentication and cloning via SSH.
+Original Terminal screenshots are in evidence/ssh_authentication.png and evidence/ssh_clone.png
+and embedded in Assignment_Documentation.docx. Initial project setup used HTTPS;
+the later SSH clone verifies the required SSH workflow.
+
+## Submission
+Upload only Git_and_GitHub_VeerbhadrasinhJadeja.zip to the submission portal.

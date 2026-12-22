@@ -4,5 +4,8 @@
 <body><h1>To-Do Items</h1><form action="/submittodoitem" method="post">
 <label>Item Name<input name="itemName" required maxlength="200"></label>
 <label>Item Description<textarea name="itemDescription" required maxlength="5000"></textarea></label>
+<label>Item ID<input name="itemId" maxlength="200"></label>
+<label>Item UUID<input name="itemUuid" maxlength="200"></label>
+<label>Item Hash<input name="itemHash" maxlength="200"></label>
 <!-- EXTRA_FIELDS -->
 <button type="submit">Save item</button></form><p><a href="/api">View API</a></p></body></html>

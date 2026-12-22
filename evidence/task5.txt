@@ -1,0 +1,12 @@
+$ git status --short
+?? evidence/
+
+$ git ls-remote --heads origin
+0ab58a761e43c7ecf35cdd2a3b5f17a67465ca2d	refs/heads/backup_before_reset
+43edeb00a216d0d0b23e972f12c2b48f1ff899cf	refs/heads/main
+a78cb349f2e4b8a41b0a2cba00e841a97def0872	refs/heads/master_1
+2e8f16d86634423c2c01ecc71d77b7bb218913f9	refs/heads/master_2
+8b65e8860e1b9c0924bdc72e6b03b974755e969b	refs/heads/veerbhadrasinh-8
+26e455314ea388034862accbe053f8102c7d9afd	refs/heads/veerbhadrasinh-8_new
+
+API integration test: PASS (real MongoDB; JSON and form persistence verified).

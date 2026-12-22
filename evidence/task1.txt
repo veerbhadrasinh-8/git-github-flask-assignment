@@ -1,0 +1,7 @@
+$ git remote -v
+origin	https://github.com/veerbhadrasinh-8/git-github-flask-assignment.git (fetch)
+origin	https://github.com/veerbhadrasinh-8/git-github-flask-assignment.git (push)
+
+$ git log --oneline veerbhadrasinh-8
+8b65e88 Add Flask project and JSON API
+9bad910 Initialize repository

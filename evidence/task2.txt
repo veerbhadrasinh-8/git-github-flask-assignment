@@ -1,0 +1,15 @@
+$ git show --format=fuller --stat :/Resolve
+commit 7ed391a5b03659251d61a60fe4e66eaa2aa15af8
+Merge: 5be5c2f 26e4553
+Author:     veerbhadrasinh-8 <jadejaveer528@gmail.com>
+AuthorDate: Tue Dec 22 20:26:26 2026 +0530
+Commit:     veerbhadrasinh-8 <jadejaveer528@gmail.com>
+CommitDate: Tue Dec 22 20:26:26 2026 +0530
+
+    Resolve JSON conflict accepting new branch
+
+ data.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+$ git show main:data.json
+{"message": "Updated API from new branch", "version": 2}

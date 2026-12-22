@@ -7,6 +7,10 @@ from pymongo.errors import PyMongoError
 
 app = Flask(__name__)
 
+@app.get("/api/health")
+def health():
+    return jsonify(status="ok", service="flask-backend")
+
 @app.get("/")
 def home():
     return render_template("index.html")

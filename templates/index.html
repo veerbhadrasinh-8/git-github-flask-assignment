@@ -1,1 +1,8 @@
-<!doctype html><html lang="en"><title>Flask Project</title><h1>Flask Project</h1><a href="/api">API</a></html>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>To-Do Items</title>
+<style>body{font:18px system-ui;max-width:650px;margin:60px auto;padding:24px;background:#f0f4f8;color:#18354b}form{padding:30px;background:white;border-radius:16px}label{display:block;margin:16px 0}input,textarea{display:block;box-sizing:border-box;width:100%;padding:12px;margin-top:8px}button{padding:12px 24px;background:#176b89;color:white;border:0;border-radius:6px}</style></head>
+<body><h1>To-Do Items</h1><form action="/submittodoitem" method="post">
+<label>Item Name<input name="itemName" required maxlength="200"></label>
+<label>Item Description<textarea name="itemDescription" required maxlength="5000"></textarea></label>
+<!-- EXTRA_FIELDS -->
+<button type="submit">Save item</button></form><p><a href="/api">View API</a></p></body></html>

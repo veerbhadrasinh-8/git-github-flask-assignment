@@ -9,7 +9,7 @@ app = Flask(__name__)
 
 @app.get("/api/health")
 def health():
-    return jsonify(status="ok", service="flask-backend")
+    return jsonify(status="ok", service="flask-backend", version="webhook-v1")
 
 @app.get("/")
 def home():
